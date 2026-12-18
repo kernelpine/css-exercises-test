@@ -46,3 +46,23 @@ a {
 ul {
   list-style-type: none;
 }
+
+.header{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px;
+}
+.left-group,
+.right-group{
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+ul{
+  list-style-type: none;
+  display: flex;
+  gap: 16px;
+  margin: 0;
+  padding: 0;
+}
