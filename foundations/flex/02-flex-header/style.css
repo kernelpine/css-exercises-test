@@ -35,4 +35,5 @@ a {
 .right-links {
   display: flex;
   gap: 16px;
+  justify-content: space-between;
 }
